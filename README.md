@@ -206,22 +206,6 @@ Testing is performed manually through the simulator interface using predefined e
 | Invalid input message | Check that every input character belongs to the inferred alphabet. |
 | DFA validation error | Ensure every state has exactly one transition for each alphabet symbol. |
 | Unexpected rejection | Inspect the execution trace and accepting states. |
-
-## 10. Team Contributions and Acknowledgements
-
-**Group ID:** 4
-
-| Member | Name | Student ID | Contribution |
-|---|---|---|---|
-| Member 1 | S24CSEU1072 | DEV SONI | Frontend and UI/UX |
-| Member 2 | S24CSEU1061 | ADARSH RAJ | Automaton editor and SVG rendering |
-| Member 3 | S24CSEU1069 | ARUSHI SINGH | DFA/NFA algorithms and validation |
-| Member 4 | S24CSEU1050 | ISHITA SAHAI | Simulation, playback and testing |
-
-**Acknowledgements**
-
-We thank the faculty of the School of Computer Science and Engineering Technology, Bennett University, for their guidance and support throughout the CSET302 project.
-
 ---
 
 **Project:** Automata Studio  
